@@ -1,0 +1,1 @@
+function e(e,t){let n=e instanceof Element?e:null;return n?!!n.closest(`[data-select-popup]`)||!!t&&t.contains(n):!1}export{e as t};
