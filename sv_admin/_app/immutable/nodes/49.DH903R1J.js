@@ -1,1 +1,0 @@
-import{U as e,mt as t,pt as n,ut as r}from"../chunks/BHo_RNNY.js";import{a as i}from"../chunks/DYLz7WRE.js";import"../chunks/83N_PM3w.js";import{t as a}from"../chunks/CD9DHsap.js";function o(o,s){t(s,!0);{let t=r(()=>i(`/tasks`));a(o,{get backHref(){return e(t)},backFrom:`/tasks`,backLabel:`Задачи`,backClass:`lg:hidden`})}n()}export{o as component};
