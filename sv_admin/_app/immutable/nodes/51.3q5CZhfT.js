@@ -1,1 +1,0 @@
-import{F as e,L as t,St as n,nt as r,xt as i}from"../chunks/Cv619Wxn.js";import{t as a}from"../chunks/D1EhYpk9.js";var o=t(`<div class="flex flex-col items-center gap-3 py-24 text-center text-stone-500"><!> <p>Выберите продажу в списке</p></div>`);function s(t){var s=o(),c=r(s);a(c,{name:`taskList`,class:`size-12 text-stone-300`}),i(2),n(s),e(t,s)}export{s as component};
