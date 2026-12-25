@@ -1,0 +1,1 @@
+import{ht as e,q as t,vt as n,yt as r}from"../chunks/D5tlCnI1.js";import{t as i}from"../chunks/Ck0woQo_.js";import"../chunks/B6yv_tyr.js";import{t as a}from"../chunks/DOECV__q.js";function o(o,s){r(s,!0);{let n=e(()=>Number(i.params.id));a(o,{get id(){return t(n)}})}n()}export{o as component};
